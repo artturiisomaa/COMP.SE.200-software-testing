@@ -27,6 +27,11 @@ jobs:
       continue-on-error: true
       run: node --test --experimental-test-coverage --test-reporter=lcov --test-reporter-destination=coverage/lcov.info
 
+    - name: Debug coverage report
+      run: |
+        ls -l coverage/
+        cat coverage/lcov.info
+
     - name: Upload coverage to coveralls
       uses: coverallsapp/github-action@v2
       with:

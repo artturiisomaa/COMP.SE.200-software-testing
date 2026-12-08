@@ -1,7 +1,7 @@
 import toString from "../tested/src/toString.js"
 import {expect} from "chai"
 
-describe("Phase 1 | At", () => {
+describe("Phase 1 | toString", () => {
     it("Normal input with plain number", () => {
         expect(toString(3)).to.equal('3')
     })

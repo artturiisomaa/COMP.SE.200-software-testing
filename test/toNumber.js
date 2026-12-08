@@ -2,7 +2,7 @@ import toNumber from "../tested/src/toNumber.js"
 import {expect} from "chai"
 import { describe, it } from "node:test"
 
-describe("Phase 1 | toNumber", () => {
+describe("Phase 2 | toNumber", () => {
     it("Normal input with plain number", () => {
         expect(toNumber(3)).to.equal(3)
     })

@@ -2,7 +2,7 @@ import filter from "../tested/src/filter.js"
 import {expect} from "chai"
 import { describe, it } from "node:test"
 
-describe("Phase 1 | Filter", () => {
+describe("Phase 2 | Filter", () => {
     it("Documented normal input", () => {
         const users = [
         { 'user': 'barney', 'active': true },

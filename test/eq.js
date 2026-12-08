@@ -2,7 +2,7 @@ import eq from "../tested/src/eq.js"
 import {expect} from "chai"
 import { describe, it } from "node:test"
 
-describe("Phase 1 | eq", () => {
+describe("Phase 2 | eq", () => {
     it("Compare two equal numbers", () => {
         const number = 3
         expect(eq(number, number)).to.equal(true)

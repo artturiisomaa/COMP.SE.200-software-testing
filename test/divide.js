@@ -2,7 +2,7 @@ import divide from "../tested/src/divide.js"
 import {expect} from "chai"
 import { describe, it } from "node:test"
 
-describe("Phase 1 | Divide", () => {
+describe("Phase 2 | Divide", () => {
     it("Input with two different numbers", () => {
         expect(divide(6, 4)).to.equal(1.5)
     })

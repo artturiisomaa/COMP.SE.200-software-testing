@@ -2,7 +2,7 @@ import get from "../tested/src/get.js"
 import {expect} from "chai"
 import { describe, it } from "node:test"
 
-describe("Phase 1 | get", () => {
+describe("Phase 2 | get", () => {
     it("Normal input without default value", () => {
         const object = { 'a': [{ 'b': { 'c': 3 } }] }
         expect(get(object, 'a[0].b.c')).to.equal(3)

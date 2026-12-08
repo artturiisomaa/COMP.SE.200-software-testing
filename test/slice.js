@@ -2,7 +2,7 @@ import slice from "../tested/src/slice.js"
 import {expect} from "chai"
 import { describe, it } from "node:test"
 
-describe("Phase 1 | Slice", () => {
+describe("Phase 2 | Slice", () => {
     it("Documentation example for slice", () => {
         expect(slice([1, 2, 3, 4], 2)).to.deep.equal([3, 4])
     })

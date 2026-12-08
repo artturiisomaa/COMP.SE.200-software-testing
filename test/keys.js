@@ -2,7 +2,7 @@ import keys from "../tested/src/keys.js"
 import {expect} from "chai"
 import { describe, it } from "node:test"
 
-describe("Phase 1 | keys", () => {
+describe("Phase 2 | keys", () => {
     it("Documented usage", () => {
         function Foo() {
             this.a = 1

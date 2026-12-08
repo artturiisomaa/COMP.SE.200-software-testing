@@ -1,5 +1,6 @@
 import slice from "../tested/src/slice.js"
 import {expect} from "chai"
+import { describe, it } from "node:test"
 
 describe("Phase 1 | Slice", () => {
     it("Documentation example for slice", () => {

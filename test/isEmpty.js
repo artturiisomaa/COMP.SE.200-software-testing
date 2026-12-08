@@ -1,5 +1,6 @@
 import isEmpty from "../tested/src/isEmpty.js"
 import {expect} from "chai"
+import { describe, it } from "node:test"
 
 describe("Phase 1 | isEmpty", () => {
     it("isEmpty with null", () => {

@@ -1,5 +1,6 @@
 import eq from "../tested/src/eq.js"
 import {expect} from "chai"
+import { describe, it } from "node:test"
 
 describe("Phase 1 | eq", () => {
     it("Compare two equal numbers", () => {

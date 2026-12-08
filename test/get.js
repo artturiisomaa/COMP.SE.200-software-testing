@@ -1,5 +1,6 @@
 import get from "../tested/src/get.js"
 import {expect} from "chai"
+import { describe, it } from "node:test"
 
 describe("Phase 1 | get", () => {
     it("Normal input without default value", () => {

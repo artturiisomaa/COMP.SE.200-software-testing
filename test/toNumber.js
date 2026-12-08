@@ -1,5 +1,6 @@
 import toNumber from "../tested/src/toNumber.js"
 import {expect} from "chai"
+import { describe, it } from "node:test"
 
 describe("Phase 1 | toNumber", () => {
     it("Normal input with plain number", () => {

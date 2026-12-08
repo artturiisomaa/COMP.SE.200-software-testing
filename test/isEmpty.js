@@ -1,26 +1,6 @@
 import isEmpty from "../tested/src/isEmpty.js"
 import {expect} from "chai"
 
-/*
- *
- * isEmpty(null)
- * // => true
- *
- * isEmpty(true)
- * // => true
- *
- * isEmpty(1)
- * // => true
- *
- * isEmpty([1, 2, 3])
- * // => false
- *
- * isEmpty('abc')
- * // => false
- *
- * isEmpty({ 'a': 1 })
- * // => false
- */
 describe("Phase 1 | isEmpty", () => {
     it("isEmpty with null", () => {
         expect(isEmpty(null)).to.equal(true)
